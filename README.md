@@ -1,5 +1,7 @@
 # Vertex Paint Tool (Unity 6 / URP)
 
+![preview img](Assets/preview.png)
+
 Покраска вершин любого `MeshFilter`-меша и шейдер, который смешивает 4 слоя материалов по этим зонам.
 
 ## Как это работает
